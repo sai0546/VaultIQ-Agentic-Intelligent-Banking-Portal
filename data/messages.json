@@ -1,0 +1,26 @@
+[
+  {
+    "id": "MSG-0001",
+    "from": "rahul",
+    "from_role": "customer",
+    "from_name": "Rahul Sharma",
+    "to": "staff",
+    "to_role": "staff",
+    "body": "Problem detected suspiciosus transaction hacked account",
+    "sent_at": "2026-05-03T17:13:04.833706",
+    "read_staff": true,
+    "read_customer": true
+  },
+  {
+    "id": "MSG-0002",
+    "from": "manager",
+    "from_role": "staff",
+    "from_name": "VaultIQ Manager",
+    "to": "rahul",
+    "to_role": "customer",
+    "body": "Ok contact customer support",
+    "sent_at": "2026-05-03T17:14:04.405154",
+    "read_staff": true,
+    "read_customer": true
+  }
+]
